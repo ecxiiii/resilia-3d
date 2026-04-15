@@ -1,0 +1,68 @@
+:root {
+  /* Brand palette — reverse-engineered from resilia.shop theme-color + screenshot sampling */
+  --color-brand: #0B6B53;
+  --color-brand-deep: #085946;
+  --color-brand-ink: #0A3D2C;
+  --color-mint: #CFE7D8;
+  --color-mint-soft: #E8F3ED;
+
+  /* Page canvas */
+  --color-canvas: #FBF7EC;
+  --color-canvas-warm: #F4EEDE;
+  --color-canvas-ivory: #FFF9EE;
+
+  /* Ink */
+  --color-ink: #141414;
+  --color-ink-muted: #6F6F6F;
+  --color-ink-faint: #B4B4B4;
+
+  /* Accents */
+  --color-urgent: #C53434;
+  --color-star: #1E8A61;
+  --color-badge: #F1E6CE;
+
+  /* Typography */
+  --font-display: "Fraunces", "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.375rem;
+  --fs-2xl: 1.75rem;
+  --fs-3xl: 2.25rem;
+  --fs-4xl: 3rem;
+  --fs-5xl: 4rem;
+  --fs-hero: clamp(2.75rem, 5.5vw + 1rem, 5.5rem);
+
+  /* Spacing rhythm */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-section: clamp(4rem, 8vw, 7rem);
+
+  /* Motion */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-swift: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 180ms;
+  --dur-med: 360ms;
+  --dur-slow: 720ms;
+
+  /* Layout */
+  --max-w: 1280px;
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --radius-card: 1.25rem;
+  --radius-tier: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-med: 0ms;
+    --dur-slow: 0ms;
+  }
+}
